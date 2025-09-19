@@ -8,6 +8,7 @@ import OurProcessPage from "@/sections/OurProcessPage";
 import AlternateLayoutPage from "@/sections/AlternateLayoutPage";
 import { Footer } from "@/sections/Footer";
 import Meaning from "@/sections/Meaning";
+import WhyUs from "@/sections/WhyUs";
 
 export default function Home() {
   return <> 
@@ -18,6 +19,7 @@ export default function Home() {
   <Meaning/>
   <OurProcessPage/>
   <AlternateLayoutPage/>
+  <WhyUs/>
   <Testimonials/>
   <CallToAction/>
   <Footer/>

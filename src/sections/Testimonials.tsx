@@ -8,28 +8,34 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    text: "“This product has completely transformed how I manage my projects and deadlines”",
-    name: "Sophia Perez",
-    title: "Director @ Quantum",
-    avatarImg: avatar1,
+    text: "“Working with Primescalar transformed our lead generation. We saw real results, fast.”",
+    name: "Ahmed Khan",
+    title: "Marketing Manager @ Emirates Driving School",
   },
   {
-    text: "“These AI tools have completely revolutionized our SEO entire strategy overnight”",
-    name: "Jamie Lee",
-    title: "Founder @ Pulse",
-    avatarImg: avatar2,
+    text: "“From high CPLs to consistent leads—this team knows what they’re doing.”",
+    name: "Sarah Malik",
+    title: "Director of Operations @ Dubai Real Estate Group",
   },
   {
-    text: "“The user interface is so intuitive and easy to use, it has saved us countless hours”",
-    name: "Alisa Hester",
-    title: "Product @ Innovate",
-    avatarImg: avatar3,
+    text: "“Exceptional ROI and strategic clarity. Our campaigns have never been stronger.”",
+    name: "Ayesha R.",
+    title: "Head of Growth @ Medical Training Institute",
   },
   {
-    text: "“Our team's productivity has increased significantly since we started using this tool”",
-    name: "Alec Whitten",
-    title: "CTO @ Tech Solutions",
-    avatarImg: avatar4,
+    text: "“They helped us cut costs and scale smarter—exactly what we needed.”",
+    name: " Omar Al Habsi",
+    title: "Digital Lead @ Dubai Food Café",
+  },
+  {
+    text: "“Seamless strategy, solid execution. Our leads doubled in weeks.”",
+    name: "Fatima Noor",
+    title: "Marketing Executive @ Healthcare Learning Hub",
+  },
+  {
+    text: "“Professional, performance-focused, and reliable—highly recommended.”",
+    name: "Rami Z.",
+    title: "Sales Director @ Emirates Realty Group",
   },
 ];
 
@@ -56,11 +62,7 @@ export const Testimonials = () => {
             <div key={testimonial.name} className="border border-white/15 p-6 md:p-10 rounded-xl bg-[linear-gradient(to_bottom_left,rgb(140,69,255,.3),black)] max-w-xs md:max-w-md flex-none">
               <div className="text-lg tracking-tight md:text-2xl">{testimonial.text}</div>
               <div className="flex items-center gap-3 mt-5">
-                <div className="relative after:content-[''] after:absolute after:inset-0 after:bg-[rgb(140,69,244)] after:mix-blend-soft-light before:content-[''] before:absolute before:inset-0 before:border before:border-white/30 before:z-10 before:rounded-lg">
-                  <Image src={testimonial.avatarImg}
-                    alt={`Avatar for ${testimonial.name}`}
-                    className="h-11 w-11 rounded-lg grayscale" />
-                </div>
+               
                 <div className="">
                   <div>{testimonial.name}</div>
                   <div className="text-white/50 text-sm">{testimonial.title}</div>

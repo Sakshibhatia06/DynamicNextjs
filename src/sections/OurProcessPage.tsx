@@ -45,13 +45,37 @@ export default function OurProcessPage() {
         </h2>
         <p className="text-center text-lg text-white/70 mb-12">Turning vision into action</p>
 
-        <div className="grid md:grid-cols-3 gap-6">
-          {processData.map((step, index) => (
+        <div className="grid md:grid-cols-3 gap-6 mb-6">
+          {processData.slice(0, 3).map((step, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.2 }}
+              className="relative group overflow-hidden rounded-2xl shadow-lg cursor-pointer"
+            >
+              <Image
+                src={step.image}
+                alt={step.title}
+                width={400}
+                height={200}
+                className="object-cover w-[400px] h-[300px] group-hover:scale-125 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-black/85 flex flex-col justify-center items-center text-center p-6">
+                <h3 className="text-2xl font-bold tracking-wide mb-2">{step.title}</h3>
+                <p className="text-sm text-white/80">{step.description}</p>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+
+        <div className="flex flex-col md:flex-row justify-center gap-6">
+          {processData.slice(3).map((step, index) => (
+            <motion.div
+              key={index + 3}
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: (index + 3) * 0.2 }}
               className="relative group overflow-hidden rounded-2xl shadow-lg cursor-pointer"
             >
               <Image
